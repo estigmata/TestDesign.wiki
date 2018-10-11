@@ -6,8 +6,8 @@ Una especificacion define como se va ha hacer lo que ser quiere lograr con un de
 
 ***
 
-# Referencia
-[https://philosophe.com/design/requirements/](https://philosophe.com/design/requirements/)
-[https://simplicable.com/new/requirements-vs-specifications](https://simplicable.com/new/requirements-vs-specifications)
-[https://reqexperts.com/resources/requirements-articles/articles-what-is-the-difference/](https://reqexperts.com/resources/requirements-articles/articles-what-is-the-difference/)
-[https://softwareengineering.stackexchange.com/questions/121289/what-is-the-difference-between-requirements-and-specifications](https://softwareengineering.stackexchange.com/questions/121289/what-is-the-difference-between-requirements-and-specifications)
+# Referencias
+* [https://philosophe.com/design/requirements/](https://philosophe.com/design/requirements/)
+* [https://simplicable.com/new/requirements-vs-specifications](https://simplicable.com/new/requirements-vs-specifications)
+* [https://reqexperts.com/resources/requirements-articles/articles-what-is-the-difference/](https://reqexperts.com/resources/requirements-articles/articles-what-is-the-difference/)
+* [https://softwareengineering.stackexchange.com/questions/121289/what-is-the-difference-between-requirements-and-specifications](https://softwareengineering.stackexchange.com/questions/121289/what-is-the-difference-between-requirements-and-specifications)
