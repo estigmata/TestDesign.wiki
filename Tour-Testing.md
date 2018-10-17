@@ -22,7 +22,7 @@ Otro conjunto interesante para poder ejecutar "Tour Testing":
 * **Data Tour:** Identifica la mayor cantidad de datos de la aplicación.
 * **Structure Tour:** Encuentra cada las partes físicas del producto (código, interfaces, hardware, archivos, etc...).
 
-## Referenias:
+### Referenias:
 [https://reqtest.com/testing-blog/what-is-tour-testing-a-structured-approach-to-exploratory-testing/](https://reqtest.com/testing-blog/what-is-tour-testing-a-structured-approach-to-exploratory-testing/)
 [http://www.developsense.com/blog/2009/04/of-testing-tours-and-dashboards/](http://www.developsense.com/blog/2009/04/of-testing-tours-and-dashboards/)
 [https://www.michaeldkelly.com/blog/2005/9/20/touring-heuristic.html](https://www.michaeldkelly.com/blog/2005/9/20/touring-heuristic.html)
