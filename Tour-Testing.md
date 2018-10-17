@@ -24,7 +24,11 @@ Otro conjunto interesante para poder ejecutar "Tour Testing":
 
 ### Referenias:
 [https://reqtest.com/testing-blog/what-is-tour-testing-a-structured-approach-to-exploratory-testing/](https://reqtest.com/testing-blog/what-is-tour-testing-a-structured-approach-to-exploratory-testing/)
+
 [http://www.developsense.com/blog/2009/04/of-testing-tours-and-dashboards/](http://www.developsense.com/blog/2009/04/of-testing-tours-and-dashboards/)
+
 [https://www.michaeldkelly.com/blog/2005/9/20/touring-heuristic.html](https://www.michaeldkelly.com/blog/2005/9/20/touring-heuristic.html)
+
 [http://kaner.com/?p=96](http://kaner.com/?p=96)
+
 [https://insights.sei.cmu.edu/sei_blog/2015/08/a-taxonomy-of-testing.html](https://insights.sei.cmu.edu/sei_blog/2015/08/a-taxonomy-of-testing.html)
