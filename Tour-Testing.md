@@ -32,3 +32,5 @@ Otro conjunto interesante para poder ejecutar "Tour Testing":
 [http://kaner.com/?p=96](http://kaner.com/?p=96)
 
 [https://insights.sei.cmu.edu/sei_blog/2015/08/a-taxonomy-of-testing.html](https://insights.sei.cmu.edu/sei_blog/2015/08/a-taxonomy-of-testing.html)
+
+# Hola chicos
