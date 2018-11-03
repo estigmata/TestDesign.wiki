@@ -1,6 +1,6 @@
 # Functional Testing
 
-Este testeo es ejecutado usando las especificaciones provistas por el cliente y es verificado en contra de los requeriminetos funcionales.
+Este testeo es ejecutado usando las especificaciones provistas por el cliente y es verificado en contra de los requerimientos funcionales.
 
 Las funciones o caracteristicas son testeadas insertando datos de entrada y examinando las salidas.
 
