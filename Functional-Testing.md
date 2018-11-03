@@ -8,8 +8,6 @@ El testeo funcional asegura que la aplicación satisface apropiadamente los requ
 
 Este tipo de testeo nada tiene que ver con el proceso sino con el resultado del proceso.
 
-Durante el testeo funcional, técnicas de Black Box testing son usadas.
-
 El testeo funcional son normalmente ejecutadas durante el System Testing y el Acceptance Testing.
 
 Generalmente el testeo funcional involucra los siguientes pasos:
@@ -33,3 +31,13 @@ Existen diferentes tipos de testeo funcional:
 * Black Box Testing
 * Regression Testing
 * UAT (User Acceptance Testing)
+
+### Referencia
+
+[https://www.techopedia.com/definition/19509/functional-testing](https://www.techopedia.com/definition/19509/functional-testing)
+
+[http://softwaretestingfundamentals.com/functional-testing/](http://softwaretestingfundamentals.com/functional-testing/)
+
+[https://www.guru99.com/functional-testing.html](https://www.guru99.com/functional-testing.html)
+
+[https://en.wikipedia.org/wiki/Functional_testing](https://en.wikipedia.org/wiki/Functional_testing)
