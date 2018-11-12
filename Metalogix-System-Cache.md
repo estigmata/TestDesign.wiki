@@ -1,1 +1,1 @@
-![Metalogix Function List](https://github.com/estigmata/TestDesign/blob/master/MetalogixFunctionList.png)
+![Metalogix Function List](https://github.com/estigmata/TestDesign/blob/master/MetalogixFunctionList.jpg)
