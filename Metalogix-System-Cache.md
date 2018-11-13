@@ -1,4 +1,8 @@
+# Function List
+
 ![Metalogix Function List](https://github.com/estigmata/TestDesign/blob/master/MetalogixFunctionList.jpg)
+
+# HLTC's
 
 ## Glossary
 **SCEP** System Cache Endpoint
@@ -6,7 +10,6 @@
 **UNC** Universal Naming Convention
 **NG** Negative
 
-# HLTC's
 1. < Edit SCEP > Verify, Name field text is disable for edit.
 2. < Edit SCEP > If dropdown box "Folder Content in BLOB Store" is with "No" value selected, verify "Folder Scheme" dropdown box will be disable.
 3. < Edit SCEP AS> Verify the value path is an UNC path to a folder available on the network.
